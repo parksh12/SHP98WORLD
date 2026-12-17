@@ -34,6 +34,7 @@ jobs:
           TEST_ALERT: ${{ inputs.test_alert }}
         run: python scripts/alert.py
       - name: watch alerts (shp98_bot)
+        if: false  # 일시 중지 (2026-12-18 사용자 요청). 다시 켜려면 이 줄 삭제
         continue-on-error: true
         env:
           ALERT_CONFIG: ${{ secrets.ALERT_CONFIG }}
